@@ -6,3 +6,6 @@ map.html
 
 # Python cache
 __pycache__/
+
+# Map built for GitHub Pages
+site/
